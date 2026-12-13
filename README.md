@@ -1,6 +1,6 @@
 # Accounting Anomaly Detection — Laravel Go
 
-> Accounting anomaly detection capability for Liberu Accounting Erp.
+> Advisory, tenant-scoped anomaly findings. Findings never post journals, release payments, or bypass approval controls.
 
 [Product reference](https://github.com/liberusoftware/project-accounting-erp-laravel-filament) · [Boilerplate reference](https://github.com/liberusoftware/project-boilerplate-laravel-filament) · [Liberu Software](https://liberusoftware.com)
 
@@ -10,7 +10,7 @@ This repository is the planned Go module for the **Accounting ERP** product. It 
 
 ## Planned capability scope
 
-- Accounting anomaly detection capability for Liberu Accounting Erp.
+- Advisory, tenant-scoped anomaly findings. Findings never post journals, release payments, or bypass approval controls.
 
 ## Integration direction
 
